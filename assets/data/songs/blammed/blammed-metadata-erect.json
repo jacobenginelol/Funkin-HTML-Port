@@ -6,7 +6,7 @@
   "playData": {
     "difficulties": ["erect", "nightmare"],
     "characters": {
-      "player": "bf",
+      "player": "bf-holding-gf",
       "girlfriend": "gf",
       "opponent": "pico",
       "instrumental": "erect"
