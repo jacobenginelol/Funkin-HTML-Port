@@ -41,22 +41,22 @@
     {
       "name": "singLEFT",
       "prefix": "BF NOTE LEFT0",
-      "offsets": [12, 7]
+      "offsets": [10, -202]
     },
     {
       "name": "singDOWN",
       "prefix": "BF NOTE DOWN0",
-      "offsets": [-10, -10]
+      "offsets": [-5, -250]
     },
     {
       "name": "singUP",
       "prefix": "BF NOTE UP0",
-      "offsets": [-29, 10]
+      "offsets": [-20, -190]
     },
     {
       "name": "singRIGHT",
       "prefix": "BF NOTE RIGHT0",
-      "offsets": [-41, 23]
+      "offsets": [-50, -210]
     },
     {
       "name": "singLEFTmiss",
