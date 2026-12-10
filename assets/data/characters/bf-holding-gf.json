@@ -35,27 +35,27 @@
     },
     {
       "name": "idle",
-      "prefix": "BF idle dance w gf0",
+      "prefix": "idle",
       "offsets": [0, 0]
     },
     {
       "name": "singLEFT",
-      "prefix": "BF NOTE LEFT0",
+      "prefix": "left",
       "offsets": [10, -202]
     },
     {
       "name": "singDOWN",
-      "prefix": "BF NOTE DOWN0",
+      "prefix": "down",
       "offsets": [-5, -250]
     },
     {
       "name": "singUP",
-      "prefix": "BF NOTE UP0",
+      "prefix": "up",
       "offsets": [-20, -190]
     },
     {
       "name": "singRIGHT",
-      "prefix": "BF NOTE RIGHT0",
+      "prefix": "right",
       "offsets": [-50, -210]
     },
     {
